@@ -1,6 +1,6 @@
-Firebase live link : https://my-portfolio-8fdcc.firebaseapp.com/ 
+Firebase live link : https://balajipreetham-portfolio.web.app 
 or 
-https://my-portfolio-8fdcc.web.app/
+https://balajipreetham-portfolio.firebaseapp.com/
 
 
 
